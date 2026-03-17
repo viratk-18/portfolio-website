@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animesh Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>Animesh Singh</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a BCA student and aspiring full stack developer.
+            I have knowledge of HTML, CSS, and SQL.
+        </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project">
+            <h3>Student Management System</h3>
+            <p>SQL-based project for managing student records, attendance, and performance.</p>
+            <a href="https://github.com/viratk-18/student-management-system-sql" target="_blank">
+                View on GitHub
+            </a>
+        </div>
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>This is my personal portfolio built using HTML and CSS.</p>
+            <a href="https://github.com/viratk-18/portfolio-website" target="_blank">
+                View on GitHub
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>Email: 
+            <a href="mailto:thakuranimeshsingh265@gmail.com">
+                thakuranimeshsingh265@gmail.com
+            </a>
+        </p>
+
+        <p>GitHub: 
+            <a href="https://github.com/viratk-18" target="_blank">
+                github.com/viratk-18
+            </a>
+        </p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Animesh Singh</p>
+    </footer>
+
+</body>
+</html>
